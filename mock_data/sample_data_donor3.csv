@@ -1,0 +1,19 @@
+Time (min),Stimulus,Insulin Release (ng/100 islets/min),Glucagon Release (pg/100 islets/min),DNA content (ng/islet),Insulin Content  (ng/islet),Glucagon Content (pg/islet)
+0,Low Glucose (2.8 mM),0.11,52.4,11.2,130.1,365.2
+2,Low Glucose (2.8 mM),0.10,53.1,11.2,130.1,365.2
+4,Low Glucose (2.8 mM),0.11,51.9,11.2,130.1,365.2
+6,Low Glucose (2.8 mM),0.09,53.8,11.2,130.1,365.2
+8,Low Glucose (2.8 mM),0.10,52.7,11.2,130.1,365.2
+10,Low Glucose (2.8 mM),0.11,52.2,11.2,130.1,365.2
+12,High Glucose (16.7 mM),0.48,32.5,11.2,128.8,364.1
+14,High Glucose (16.7 mM),0.72,28.3,11.2,127.5,362.9
+16,High Glucose (16.7 mM),0.85,25.7,11.2,126.2,361.7
+18,High Glucose (16.7 mM),0.79,26.9,11.2,125.0,360.5
+20,High Glucose (16.7 mM),0.81,27.4,11.2,123.9,359.4
+22,High Glucose (16.7 mM),0.78,28.1,11.2,122.8,358.3
+24,Low Glucose (2.8 mM),0.14,49.5,11.2,122.5,358.0
+26,Low Glucose (2.8 mM),0.12,50.8,11.2,122.5,358.0
+28,Low Glucose (2.8 mM),0.11,51.4,11.2,122.5,358.0
+30,Low Glucose (2.8 mM) + KCl (30 mM),0.65,35.2,11.2,121.8,357.3
+32,Low Glucose (2.8 mM) + KCl (30 mM),0.61,36.0,11.2,121.5,357.0
+34,Low Glucose (2.8 mM) + KCl (30 mM),0.58,36.8,11.2,121.2,356.7
